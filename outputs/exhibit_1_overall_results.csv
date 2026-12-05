@@ -1,0 +1,13 @@
+Metric,Result
+Treatment group size,2432
+Control group size,2568
+Treatment purchase rate,20.64%
+Control purchase rate,17.13%
+Absolute treatment effect (pp),3.51
+Relative lift (%),20.47
+Two-sided p-value,0.0015
+95% CI lower bound (pp),1.34
+95% CI upper bound (pp),5.68
+Profit per customer offered,$-0.66
+Monthly incremental profit,"$-33,057"
+Annual incremental profit,"$-396,689"
