@@ -13,7 +13,6 @@ CIS9557_Assignment2/
 ├── README.md
 ├── code/
 │   ├── analysis.py
-│   └── build_report.py          # Optional; see note below
 ├── data/
 │   ├── aaa_clothing_experiment_data.csv
 │   └── [Excel workbook containing the outputs]
