@@ -1,5 +1,3 @@
-# CIS 9557 – Individual Assignment 2
-
 ## Project overview
 
 This project evaluates the effectiveness and profitability of a promotional offer for AAA Clothing. The Python program compares customers who were offered the promotion with customers who were not offered it, uses K-Means clustering to create customer segments, and evaluates whether the promotion should be offered to everyone or only to selected segments. It also estimates whether the value created by targeted promotion justifies the annual cost of external customer data.
@@ -109,7 +107,5 @@ python code/analysis.py
 
 The program uses `Path(__file__)` to locate the project folder, so keeping `analysis.py` inside the `code/` folder and the CSV inside `data/` is important. The `outputs/` folder is created automatically if it does not already exist.
 
-## AI use documentation
 
-AI tools were used as supplementary assistance during completion of this assignment. The `AI_Use/` folder should contain the AI-use statement and the complete, unedited transcripts of the relevant ChatGPT and Gemini conversations used for the assignment. The README is only a guide to those materials; it does not replace the declaration or the transcripts. Before submission, confirm that every relevant conversation is included and that the transcript files open correctly.
 
